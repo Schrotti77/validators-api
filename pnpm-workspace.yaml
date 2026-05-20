@@ -35,7 +35,7 @@ catalog:
   lint-staged: ^16.1.2
   nimiq-css: ^1.0.0-beta.61
   nimiq-rpc-client-ts: 1.0.0-beta.28
-  nuxt: ^4.0.1
+  nuxt: ^4.4.6
   nuxt-charts: 2.1.2
   nuxt-safe-runtime-config: ^0.1.1
   ofetch: ^1.4.1
