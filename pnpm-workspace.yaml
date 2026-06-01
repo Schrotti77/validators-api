@@ -51,7 +51,7 @@ catalog:
   valibot: ^1.1.0
   vite-plugin-top-level-await: ^1.6.0
   vite-plugin-wasm: ^3.5.0
-  vitest: ^3.2.4
+  vitest: ^4.1.0
   vue: ^3.5.18
   vue-chrts: ^2.1.2
   vue-router: ^4.5.1
